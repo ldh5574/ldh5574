@@ -24,6 +24,9 @@
 ---
 
 ### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ldh5574&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ldh5574&show_icons=true&theme=tokyonight" />
@@ -52,6 +55,13 @@
 ---
 
 ### 🏆 GitHub Trophies
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ldh5574&theme=onedark&row=1&column=6" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1E3A8A&height=120&section=footer" />
+</p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=ldh5574&theme=darkhub&row=1&column=6" />
