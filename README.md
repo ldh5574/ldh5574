@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi there</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=3000&color=36BCF7&center=true&vCenter=true&lines=Backend+Developer;Data+%26+System+Architecture;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=3000&color=36BCF7&center=true&vCenter=true&lines=Backend+Developer;Always+Learning+New+Things" />
 </p>
 
 ---
